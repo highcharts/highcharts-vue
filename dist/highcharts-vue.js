@@ -161,7 +161,6 @@ function _arrayLikeToArray(r, a) { (null == a || a > r.length) && (a = r.length)
 ;
 
 var generateVueComponent = function generateVueComponent(Highcharts) {
-  var _this = this;
   return {
     render: function render() {
       return (0,external_root_Vue_commonjs_vue_commonjs2_vue_amd_vue_.h)('div', {
@@ -170,7 +169,7 @@ var generateVueComponent = function generateVueComponent(Highcharts) {
     },
     beforeUnmount: function beforeUnmount() {
       var _this$chart;
-      return _this === null || _this === void 0 || (_this$chart = _this.chart) === null || _this$chart === void 0 ? void 0 : _this$chart.destroy();
+      (_this$chart = this.chart) === null || _this$chart === void 0 || _this$chart.destroy();
     },
     props: {
       constructorType: {

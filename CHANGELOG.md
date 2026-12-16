@@ -2,7 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
-### [2.0.2](https://github.com/highcharts/highcharts-vue/compare/v2.0.1...v2.0.2) (2025-08-18)
+### [2.0.3](https://github.com/highcharts/highcharts-vue/compare/v2.0.2...v2.0.3) (2026-12-15)
+
+- Fixed [#290](https://github.com/highcharts/highcharts-vue/pull/290), chart was not destroyed on component unmount, causing a memory leak.
+- Updated [license information](https://github.com/highcharts/highcharts-vue/blob/master/LICENSE.txt).
+- Added a [Links section](https://github.com/highcharts/highcharts-vue/blob/master/README.md#links) to the README.
+
+### [2.0.2](https://github.com/highcharts/highcharts-vue/compare/v2.0.1...v2.0.2) (2026-08-21)
 
 - Fixed [#282](https://github.com/highcharts/highcharts-vue/issues/282), `app.use()` failing on Vite 8 due to CJS default export interop.
 - Fixed [#263](https://github.com/highcharts/highcharts-vue/pull/263), null reference error on update.
